@@ -1,1 +1,1 @@
-* [Home](/)
+* [Home](https://github.com/Miso-Code/sportapp/wiki)
