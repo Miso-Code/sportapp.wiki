@@ -1,6 +1,12 @@
-# Espacio para documentación y gestión del proyecto
+# SportApp
+
+## Inicio
+
+SportApp es un proyecto de grado asignado por la Universidad de los Andes. Este proyecto tiene como objetivo desarrollar una aplicación web y móvil, en la cual se pueda validar todos los temas enseñados por la maestría MISO. La duración del proyecto será de dos cortes, cada uno con una duración de 8 semanas. Durante la primera semana se abordará el análisis y diseño de la aplicación, mientras que la segunda fase se dedicará al desarrollo e implementación.
 
 ## Equipo
+
+A continuación se muestra el equipo de trabajo
 
 | Nombres       | Apellidos         | Correo @uniandes           | Usuario de GitHub |
 |---------------|-------------------|----------------------------|-------------------|
