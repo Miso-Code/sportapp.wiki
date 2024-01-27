@@ -4,7 +4,7 @@
 - [Reglas de Trabajo](Reglas-De-Trabajo)
 - [Acuerdos de trabajo](Acuerdos-de-trabajo)
 
-# Semanas de trabajo
+## Semanas de trabajo
 
-## 1
+### 1
 - [Acta de constitución](acta-de-constitucion)
