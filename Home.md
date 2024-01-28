@@ -23,3 +23,8 @@ Nuestra metodología de trabajo consistirá en reuniones semanales en Zoom, Goog
 Se utilizará un Software de seguimiento de proyectos llamado Jira. En este se hará gestión de todo el progreso del proyecto.
 
 Se puede acceder al Jira del equipo en el siguiente link: https://misoteam-proyecto.atlassian.net/jira/software/projects/PFINAL/boards/1
+
+# Repositorios
+
+- [Web](https://github.com/Miso-Code/sportapp-web)
+- [Mobile](https://github.com/Miso-Code/sportapp-mobile)
