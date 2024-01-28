@@ -17,3 +17,9 @@ A continuación se muestra el equipo de trabajo
 # Metodología de trabajo
 
 Nuestra metodología de trabajo consistirá en reuniones semanales en Zoom, Google Meet o Discord para discutir el progreso del proyecto y establecer los objetivos para la semana siguiente. Estas reuniones se llevarán a cabo todos los lunes y miércoles de 7:30 pm a 8:30 pm y sábado de 9:00 am a 12:00 pm (hora de Colombia).
+
+# Seguimiento del proyecto
+
+Se utilizará un Software de seguimiento de proyectos llamado Jira. En este se hará gestión de todo el progreso del proyecto.
+
+Se puede acceder al Jira del equipo en el siguiente link: https://misoteam-proyecto.atlassian.net/jira/software/projects/PFINAL/boards/1
