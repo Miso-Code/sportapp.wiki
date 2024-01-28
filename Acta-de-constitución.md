@@ -1,0 +1,3 @@
+![image](https://github.com/Miso-Code/sportapp/assets/25392457/7a922f07-3fd3-42c4-816f-d23fda9c4173)
+
+[Acta de constitución SportApp](https://github.com/Miso-Code/sportapp/files/14076757/Acta_de_constitucion_sportapp.pdf)
