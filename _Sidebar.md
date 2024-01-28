@@ -7,5 +7,5 @@
 ## Semanas de trabajo
 
 ### 1
-- [Acta de constitución](acta-de-constitucion)
+- [Acta de constitución](acta-de-constitución)
 - [Video de evidencia](video-de-evidencia)
