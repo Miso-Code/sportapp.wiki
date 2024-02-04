@@ -1,0 +1,1 @@
+[Enlace al video](https://uniandes-my.sharepoint.com/:v:/g/personal/ef_loaiza_uniandes_edu_co/EWYS-tLzhI5Gv_FUdnsnIYwBM2Rt9Qc94Tx-BnYD9CD-2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JyEtYO)
