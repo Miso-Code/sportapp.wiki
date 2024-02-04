@@ -12,7 +12,7 @@
 
 ### 2
 
-- [Alcance del proyecto](edt)
+- [Alcance del proyecto](alcance-del-proyecto)
 - [Documento de Objetivos, restricciones y requisitos de calidad](objetivos-restricciones-y-requisitos-de-calidad)
 - [Documento de estrategia de pruebas](documento-de-estrategia-de-pruebas)
 - [Documento de visión de arquitectura](Documento-de-visión-de-arquitectura)
