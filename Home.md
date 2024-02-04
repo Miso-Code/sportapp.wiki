@@ -24,6 +24,10 @@ Se utilizará un Software de seguimiento de proyectos llamado Jira. En este se h
 
 Se puede acceder al Jira del equipo en el siguiente link: https://misoteam-proyecto.atlassian.net/jira/software/projects/PFINAL/boards/1
 
+Se utilizará el software de seguimiento de proyectos llamado GitHub Projects. Este hará gestión de todo el progreso del trabajo realizado para crear el proyecto en la materia proyecto 1
+
+Se puede acceder al GitHub Projects del equipo en el siguiente link:: https://github.com/orgs/Miso-Code/projects/3
+
 # Repositorios
 
 - [Web](https://github.com/Miso-Code/sportapp-web)
