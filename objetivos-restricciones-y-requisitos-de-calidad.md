@@ -1,4 +1,5 @@
 
-<img width="670" alt="image" src="https://github.com/Miso-Code/sportapp/assets/25392457/dc27dcf5-f567-4e6d-a70f-e312bc076b7f">
+<img width="672" alt="image" src="https://github.com/Miso-Code/sportapp/assets/25392457/56a7561e-7b23-4b48-9aad-0bc00ff58948">
 
-[Objetivos, restricciones y requisitos de calidad](https://github.com/Miso-Code/sportapp/files/14157629/Objetivos.restricciones.y.requisitos.de.calidad.pdf)
+
+[Objetivos, restricciones y requisitos de calidad](https://github.com/Miso-Code/sportapp/files/14158446/Objetivos.restricciones.y.requisitos.de.calidad.1.pdf)
