@@ -18,3 +18,11 @@
 - [Documento de visión de arquitectura](Documento-de-visión-de-arquitectura)
 - [Video de evidencia](video-de-evidencia-semana-2)
 
+### 3
+
+- [Escenarios de calidad](escenarios-de-calidad)
+- [HUs](hus)
+- [Cálculo de velocidad](cálculo-de-velocidad)
+- [Documento de estrategia de pruebas v2](documento-de-estrategia-de-pruebas-v2)
+- [Frameworks y ambientes](frameworks-y-ambientes)
+- [Video de evidencia](video-de-evidencia-semana-3)
