@@ -26,3 +26,9 @@
 - [Documento de estrategia de pruebas v2](documento-de-estrategia-de-pruebas-v2)
 - [Frameworks y ambientes](frameworks-y-ambientes)
 - [Video de evidencia](video-de-evidencia-semana-3)
+
+### 4
+
+- [Modelos y patrones de arquitectura](modelos-y-patrones-de-arquitectura)
+- [Diseño de experimentos](diseño-de-experimentos)
+- [Video de evidencia](video-de-evidencia-semana-4)
