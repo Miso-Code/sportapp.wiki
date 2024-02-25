@@ -32,3 +32,9 @@
 - [Modelos y patrones de arquitectura](modelos-y-patrones-de-arquitectura)
 - [Diseño de experimentos](diseño-de-experimentos)
 - [Video de evidencia](video-de-evidencia-semana-4)
+
+### 5
+
+- [Modelos y patrones de arquitectura refinado](modelos-y-patrones-de-arquitectura-v2)
+- [Diseño de experimentos refinado](diseño-de-experimentos-v2)
+- [Video de evidencia](video-de-evidencia-semana-5)
