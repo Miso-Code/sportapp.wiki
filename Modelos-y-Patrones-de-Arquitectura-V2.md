@@ -5,4 +5,5 @@
 - Presentación: [Modelos y patrones de arquitectura refinado.pdf](https://github.com/Miso-Code/sportapp/files/14398131/Modelos.y.patrones.de.arquitectura-refinado.pdf)
 
 
-- Diagramas en mejor resolución: [Tácticas modelos arquitectura refinado.pdf](https://github.com/Miso-Code/sportapp/files/14398129/Tacticas.modelos.arquitectura-refinado.pdf)
+- Diagramas en mejor resolución: 
+[Tácticas modelos arquitectura - refinado.pdf](https://github.com/Miso-Code/sportapp/files/14398139/Tacticas.modelos.arquitectura.-.refinado.pdf)
