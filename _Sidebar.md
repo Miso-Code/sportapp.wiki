@@ -35,6 +35,12 @@
 
 ### 5
 
-- [Modelos y patrones de arquitectura refinado](modelos-y-patrones-de-arquitectura-v2)
-- [Diseño de experimentos refinado](diseño-de-experimentos-v2)
+- [Modelos y patrones de arquitectura refinado v2](modelos-y-patrones-de-arquitectura-v2)
+- [Diseño de experimentos refinado v2](diseño-de-experimentos-v2)
 - [Video de evidencia](video-de-evidencia-semana-5)
+
+# 6 
+
+- [Prototipo](prototipo-semana-6)
+- [Modelos y patrones de arquitectura refinado v3](modelos-y-patrones-de-arquitectura-v3)
+- [Video de evidencia](video-de-evidencia-semana-6)
