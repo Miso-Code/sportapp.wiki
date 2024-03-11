@@ -51,4 +51,4 @@
 - [Modelos y patrones de arquitectura refinado - v4](modelos-y-patrones-de-arquitectura-v4)
 - [Documento resultado de experimentos](documento-resultado-de-experimentos)
 - [Plan de trabajo](plan-de-trabajo-semana-7)
-- [Video de evidencia](video-de-evidencia-semana-6)
+- [Video de evidencia](video-de-evidencia-semana-7)
