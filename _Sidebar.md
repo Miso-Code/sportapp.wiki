@@ -41,6 +41,14 @@
 
 # 6 
 
-- [Prototipo](prototipo-semana-6)
+- [Prototipos](prototipo-semana-6)
 - [Modelos y patrones de arquitectura refinado v3](modelos-y-patrones-de-arquitectura-v3)
+- [Video de evidencia](video-de-evidencia-semana-6)
+
+# 7
+
+- [Prototipos](prototipos-semana-7)
+- [Modelos y patrones de arquitectura refinado - v4](modelos-y-patrones-de-arquitectura-v4)
+- [Documento resultado de experimentos](documento-resultado-de-experimentos)
+- [Plan de trabajo](plan-de-trabajo-semana-7)
 - [Video de evidencia](video-de-evidencia-semana-6)
