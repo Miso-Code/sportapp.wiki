@@ -52,3 +52,12 @@
 - [Documento resultado de experimentos](documento-resultado-de-experimentos)
 - [Plan de trabajo](plan-de-trabajo-semana-7)
 - [Video de evidencia](video-de-evidencia-semana-7)
+
+### 8
+
+- [Prototipos](prototipos-semana-8)
+- [Modelos y patrones de arquitectura refinado - v5](modelos-y-patrones-de-arquitectura-v5)
+- [Documento resultado de experimentos](documento-resultado-de-experimentos)
+- [Plan de trabajo](plan-de-trabajo-semana-8)
+- [Documento de estrategia de pruebas v3](documento-de-estrategia-de-pruebas-v2)
+- [Video de evidencia](video-de-evidencia-semana-6)
