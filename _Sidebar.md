@@ -63,4 +63,4 @@
 - [Documento resultado de experimentos](documento-resultado-de-experimentos)
 - [Plan de trabajo](plan-de-trabajo-semana-8)
 - [Documento de estrategia de pruebas v3](documento-de-estrategia-de-pruebas-v3)
-- [Video de evidencia](video-de-evidencia-semana-6)
+- [Video de evidencia](video-de-evidencia-semana-8)
