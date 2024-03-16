@@ -64,3 +64,4 @@
 - [Plan de trabajo](plan-de-trabajo-semana-8)
 - [Documento de estrategia de pruebas v3](documento-de-estrategia-de-pruebas-v3)
 - [Video de evidencia](video-de-evidencia-semana-8)
+- [Video de lecciones aprendidas](video-de-lecciones-aprendidas)
