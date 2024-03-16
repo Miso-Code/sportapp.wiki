@@ -56,6 +56,7 @@
 ### 8
 
 - [Prototipos](prototipos-semana-8)
+- [Lecciones aprendidas](lecciones-aprendidas-semana-8)
 - [Diagramas de arquitectura](diagramas-de-arquitectura-semana-8)
 - [Diagramas de flujo de usuario](diagramas-de-flujo-de-usuario-semana-8)
 - [Modelos y patrones de arquitectura refinado - v5](modelos-y-patrones-de-arquitectura-v5)
