@@ -56,6 +56,8 @@
 ### 8
 
 - [Prototipos](prototipos-semana-8)
+- [Diagramas de arquitectura](diagramas-de-arquitectura-semana-8)
+- [Diagramas de flujo de usuario](diagramas-de-flujo-de-usuario-semana-8)
 - [Modelos y patrones de arquitectura refinado - v5](modelos-y-patrones-de-arquitectura-v5)
 - [Documento resultado de experimentos](documento-resultado-de-experimentos)
 - [Plan de trabajo](plan-de-trabajo-semana-8)
