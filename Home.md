@@ -30,5 +30,5 @@ Se puede acceder al GitHub Projects del equipo en el siguiente link:: https://gi
 
 # Repositorios
 
-- [Back](https://github.com/Miso-Code/sportapp-back)
-- [Front](https://github.com/Miso-Code/sportapp-front)
+- [Back (All microservices and infrastructure)](https://github.com/Miso-Code/sportapp-back)
+- [Front (Web and mobile)](https://github.com/Miso-Code/sportapp-front)
