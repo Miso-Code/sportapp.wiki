@@ -7,8 +7,8 @@ A continuación se evidencia el flujo de trabajo elegido por el equipo, además 
 | Nombre   | Ubicación (url/directorio)                                                           | Propósito                                                                          |
 |----------|--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | Wiki | https://github.com/Miso-Code/sportapp | Repositorio que contiene todo lo relacionado con la documentación del proyecto  |
-| Móvil | https://github.com/Miso-Code/sportapp-mobile | Repositorio que contiene todo lo relacionado con el proyecto para la aplicación móvil  |
-| Web | https://github.com/Miso-Code/sportapp-web | Repositorio que contiene todo lo relacionado con el proyecto para la aplicación web  |
+| Móvil y Web | https://github.com/Miso-Code/sportapp-front | Monorepo que contiene todo lo relacionado con el proyecto para la aplicación móvil y web  |
+| Backend| https://github.com/Miso-Code/sportapp-back | Monorepo  que contiene todo lo relacionado con el backend de SportApp |
 
 ## Ramas
 | Nombre rama  | Propósito                                                                                |
